@@ -6,4 +6,4 @@ Naver AI Tech 4기 RecSys 12조, **Recommendation is All You Need** 팀의 DKT p
 
 [협업 방식(Cooperation)](https://github.com/boostcampaitech4lv23recsys2/level2_dkt_recsys-level2-recsys-12/wiki/Cooperation)
 
-[모델 (Models)](https://github.com/boostcampaitech4lv23recsys2/level2_dkt_recsys-level2-recsys-12/wiki/%EB%AA%A8%EB%8D%B8-(Models))
+[모델 (Models)](https://github.com/boostcampaitech4lv23recsys2/level2_dkt_recsys-level2-recsys-12/wiki/Models)
